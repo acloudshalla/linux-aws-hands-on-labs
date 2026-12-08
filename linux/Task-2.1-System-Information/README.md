@@ -18,5 +18,5 @@ pwd
 
 ### Screenshot – Command Execution
 
-![Screenshot](screenshots/01-pwd.png)
+![Screenshot](screenshots/01-pwd.PNG)
 
